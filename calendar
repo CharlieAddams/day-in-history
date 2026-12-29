@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daybook — a daily journal of history, ideas and memorable moments.">
+  <title>Daybook — A little history, every day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">D</span><span>daybook<span class="brand-dot">.</span><small>A LITTLE HISTORY, EVERY DAY</small></span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav"><a class="active" href="index.html">Home</a><a href="blog.html">Blog</a><a href="photos.html">Photos</a></nav>
+</header>
+<main class="page-wrap">
+  <section class="hero">
+    <div class="eyebrow"><span class="eyebrow-line"></span> YOUR DAILY DOSE OF CURIOSITY</div>
+    <h1>Every day has<br><em>a story to tell.</em></h1>
+    <p class="hero-copy">Explore the moments that shaped our world, discover a thought worth keeping, and make today a little more meaningful.</p>
+  </section>
+  <section class="dashboard-grid">
+    <article class="panel calendar-panel">
+      <div class="panel-top"><div><div class="eyebrow">THE CALENDAR</div><h2 id="month-heading"></h2></div><div class="calendar-controls"><button id="prev-month" aria-label="Previous month">‹</button><button id="next-month" aria-label="Next month">›</button></div></div>
+      <div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div>
+      <div id="calendar-grid" class="calendar-grid"></div><div class="calendar-legend"><span class="today-dot"></span> Today <span class="selected-dot"></span> Selected day</div>
+    </article>
+    <article class="panel history-panel"><div class="history-heading"><div><div class="eyebrow">ON THIS DAY</div><h2 id="history-date"></h2></div><span class="history-icon">✳</span></div><p class="panel-intro">A few remarkable moments from the pages of history.</p><div id="events-list" class="events-list" aria-live="polite"><p class="muted">Loading historical highlights…</p></div><p class="source-note">Historical highlights via Wikipedia's On this day service.</p></article>
+  </section>
+  <section class="quote-card"><div class="quote-symbol">“</div><div class="quote-content"><div class="eyebrow">A THOUGHT FOR TODAY</div><blockquote id="daily-quote">A little inspiration…</blockquote><div id="quote-author" class="quote-author"></div></div><div class="quote-sparkle">✳</div></section>
+  <section class="journal-layout">
+    <section class="journal-main"><div class="section-heading"><div><div class="eyebrow">IDEAS, STORIES & REFLECTIONS</div><h2>Latest from the journal</h2></div><a class="view-all" href="blog.html">View all articles ↗</a></div><div id="home-articles" class="articles-list"></div></section>
+    <aside class="publish-sidebar"><div class="eyebrow">FROM THE EDITOR</div><h2>A space for your stories.</h2><p class="panel-intro">Share a thought, publish an article or add a photograph to the Daybook collection.</p><a class="sidebar-link" href="blog.html#publish-article">＋ Publish an article</a><a class="sidebar-link" href="photos.html#upload-photo">＋ Add photographs</a><div class="sidebar-small">Your personal publishing space</div></aside>
+  </section>
+  <div class="ad-slot" id="ad-slot" aria-label="Advertisement area"><span>ADVERTISEMENT</span><small>Ad space — available after AdSense setup and consent</small></div>
+</main>
+<footer class="site-footer"><a class="footer-brand" href="index.html">daybook.</a><span>Made for the curious · <span class="year"></span></span><a href="#" class="cookie-settings">Cookie settings</a></footer>
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie preferences" aria-modal="false">
+  <div class="cookie-copy"><strong>Your privacy matters</strong><p>Daybook uses essential storage to operate. With your permission, optional analytics and advertising technologies may also be used.</p><button id="cookie-details-toggle" class="text-button">Cookie details</button><div id="cookie-details" class="cookie-details" hidden><label><input type="checkbox" checked disabled> Essential storage (always active)</label><label><input type="checkbox" id="analytics-consent"> Analytics cookies</label><label><input type="checkbox" id="ads-consent"> Advertising cookies</label></div></div>
+  <div class="cookie-actions"><button class="btn btn-quiet" id="reject-cookies">Essential only</button><button class="btn btn-primary" id="save-cookies">Save choices</button><button class="btn btn-primary" id="accept-cookies">Accept all</button></div>
+</div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
